@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Booking Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 350px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 6px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 12px;
+            padding: 7px 12px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            border-top: 1px solid gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Hotel Room Booking Form</h2>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone:</label>
+        <input type="tel" placeholder="Enter phone number">
+
+        <label>Check-in Date:</label>
+        <input type="date" required>
+
+        <label>Check-out Date:</label>
+        <input type="date" required>
+
+        <label>Room Type:</label>
+        <select>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+        </select>
+
+        <label>Number of Guests:</label>
+        <input type="number" min="1" max="10">
+
+        <label>Special Requests:</label>
+        <textarea rows="4" placeholder="Enter your requirements"></textarea>
+
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+    <footer>
+        <p>Name: Shruti</p>
+        <p>Admission No: 2026B15310077</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
